@@ -2,7 +2,7 @@
 
 Projeto do bootcamp da DIO: enumeração de serviços, reconhecimento de usuários via SMB (null session) e ataque de força bruta / password spraying contra FTP, SMB e um formulário web (DVWA), em laboratório isolado no VirtualBox.
 
-> ⚠️ **Aviso:** todos os testes foram feitos em um ambiente isolado (rede interna `homelab`), contra uma VM propositalmente vulnerável (Metasploitable 2) e uma aplicação propositalmente vulnerável (DVWA). Esse tipo de ataque só deve ser feito em sistemas próprios ou com autorização explícita.
+> ⚠️ **Aviso:** todos os testes foram feitos em um ambiente isolado, contra uma VM propositalmente vulnerável (Metasploitable 2) e uma aplicação propositalmente vulnerável (DVWA). Esse tipo de ataque só deve ser feito em sistemas próprios ou com autorização explícita.
 
 ## 🧪 Ambiente
 
